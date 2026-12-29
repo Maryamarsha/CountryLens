@@ -14,7 +14,7 @@ CountryLens is a Python-based data analytics project that collects, cleans, vali
 | Maryam Noor | 2025-AI-132 | Project integration, ETL pipeline and Streamlit dashboard |
 | Member 2 | 2025-AI-128| API data extraction |
 | Member 3 | 2025-AI-121 | Data transformation and Pydantic validation |
-| Member 4 | 2025-AI-135 | Exploratory data analysis and visualizations |
+| Fizza Shabbir | 2025-AI-135 | Exploratory data analysis and visualizations |
 
 All four members collaborated on the development, testing, documentation and completion of CountryLens.
 ## Project Objectives
