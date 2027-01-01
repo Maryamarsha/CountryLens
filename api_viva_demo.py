@@ -29,7 +29,15 @@ try:
 
     print("\nAPI request successful!")
     print("Total records received:", len(countries))
+# Verify required API fields
+for country in countries:
+    if not isinstance(country, dict):
+        raise ValueError("Invalid country record")
 
+    if "name" not in country or "population" not in country:
+        raise ValueError("Required fields missing")
+
+print("API data structure verified!")
     print("\nFirst 3 countries:")
     for country in countries[:3]:
         print(country.get("name"),
